@@ -1,3 +1,3 @@
 # ai-training-week1
 
-Conflict demo: ORIGINAL
+Conflict demo: Branch two
